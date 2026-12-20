@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.2 (20 Dec 2026)
+Bug fixes
+- The update screen now appears reliably when a new version is out, even on busy shared connections
+
 ## 2.2.1 (20 Dec 2026)
 Improvements
 - The app opens straight to Home with what you saw last time, then refreshes
