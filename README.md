@@ -12,10 +12,20 @@ Get the newest version from [Releases](https://github.com/1tordroid/Tordroid-Plu
 
 Phones and tablets, Android 8.0 or newer.
 
+<p>
+<img src="screenshots/dark-home.png" width="200" alt="Home with continue watching, movies and shows, dark theme">
+<img src="screenshots/light-files.png" width="200" alt="My Files with filters, light theme">
+<img src="screenshots/dark-search.png" width="200" alt="Torrent search, dark theme">
+</p>
+
 ## What it does
 
 - Join with a family invite code, or sign in
-- Add downloads: paste magnet or ed2k links (many at once), pick .torrent files, or tap a magnet link in your browser
+- Movies and shows with posters, seasons and episodes
+- Add downloads: paste magnet, ed2k or web links (many at once), pick .torrent files, or tap a magnet link in your browser
+- Filter your files by video, audio and other
+- Torrent search across 12 sites, and a built-in browser with a link grabber
+- Choose audio, subtitles, quality and speed; find subtitles online
 - Your own folder: you see and delete only your own files
 - Built-in player that remembers where you stopped, separately for each person, plus Open in VLC
 - WebDAV details for apps like VLC, Kodi and file managers
