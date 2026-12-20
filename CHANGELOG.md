@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.2.1 (20 Dec 2026)
+Improvements
+- The app opens straight to Home with what you saw last time, then refreshes
+- Faster start
+- A Settings button at the top of every screen
+- The update screen shows what is new in the version, and its download can be paused and resumed
+
 ## 2.2.0 (20 Dec 2026)
 New
 - Save files to your phone with Pause, Resume and Cancel, percent, size, speed and time left; big files use several connections and carry on after a break
