@@ -24,7 +24,8 @@ Phones and tablets, Android 8.0 or newer.
 - Movies and shows with posters, seasons and episodes
 - Add downloads: paste magnet, ed2k or web links (many at once), pick .torrent files, or tap a magnet link in your browser
 - Filter your files by video, audio and other
-- Torrent search across 12 sites, and a built-in browser with a link grabber
+- Torrent search across many sites, and a built-in browser with a link grabber
+- Save files to your phone with pause and resume; see which episodes of a show you have or miss
 - Choose audio, subtitles, quality and speed; find subtitles online
 - Your own folder: you see and delete only your own files
 - Built-in player that remembers where you stopped, separately for each person, plus Open in VLC
