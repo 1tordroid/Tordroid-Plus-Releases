@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.3 (20 Dec 2026)
+New
+- Colourful moving speed icons on search sites and downloads: lightning for fast, a rain cloud for medium, an hourglass for slow, a skull for not answering
+
 ## 2.2.2 (20 Dec 2026)
 Bug fixes
 - The update screen now appears reliably when a new version is out, even on busy shared connections
