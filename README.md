@@ -1,6 +1,30 @@
-# Tordroid Plus
+<p align="center">
+  <a href="https://tordroid.com/plus/"><img src="screenshots/banner.webp" width="100%" alt="Tordroid Plus: the family drive app. Watch, save and share at home. Invite only. On the right, My Files and Home."></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/1tordroid/Tordroid-Plus-Releases/releases/latest"><img src="https://img.shields.io/badge/version-2.2.3-f2b134?style=flat&labelColor=15181e" alt="Version 2.2.3"></a>
+  <img src="https://img.shields.io/badge/Android-8.0%2B-5fd38d?style=flat&labelColor=15181e" alt="Android 8.0 or newer">
+  <a href="https://github.com/1tordroid/Tordroid-Plus-Releases/releases"><img src="https://tordroid.com/badge/plus.svg" alt="Downloads till date"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/1tordroid/Tordroid-Plus-Releases/releases/latest"><b>Download</b></a> ·
+  <a href="#what-it-does">What it does</a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
+  <a href="https://tordroid.com/plus/">Website</a>
+</p>
 
 The Android app for Tordroid Plus, a private family drive. Joining needs an invite code from the family admin.
+
+## What makes it different
+
+|  |  |
+|---|---|
+| ![Carry on watching: it remembers where each person stopped](screenshots/home.webp) | ![A folder of your own: you see and delete only your own files](screenshots/files.webp) |
+| ![Follow every download: speed, time left, and what went wrong](screenshots/downloads.webp) | ![Nothing missed: see which episodes of a show you have](screenshots/series.webp) |
+
+<sub>Sample names and files.</sub>
 
 ## Download
 
@@ -11,12 +35,6 @@ Get the newest version from [Releases](https://github.com/1tordroid/Tordroid-Plu
 - Not sure: `universal`
 
 Phones and tablets, Android 8.0 or newer.
-
-<p>
-<img src="screenshots/dark-home.png" width="200" alt="Home with continue watching, movies and shows, dark theme">
-<img src="screenshots/light-files.png" width="200" alt="My Files with filters, light theme">
-<img src="screenshots/dark-search.png" width="200" alt="Torrent search, dark theme">
-</p>
 
 ## What it does
 
