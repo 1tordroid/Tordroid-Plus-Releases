@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.3.0 (28 Dec 2026)
+Improvements
+- The update screen never covers a video: while one plays you see a short note, and the screen comes when you close it
+- The app also looks for a new version while it stays open, and tries again soon after a lost connection
+
+Bug fixes
+- A very large .torrent file no longer makes the app run out of memory
+
+Security fixes and improvements
+
 ## 2.2.3 (20 Dec 2026)
 New
 - Colourful moving speed icons on search sites and downloads: lightning for fast, a rain cloud for medium, an hourglass for slow, a skull for not answering
