@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/1tordroid/Tordroid-Plus-Releases/releases/latest"><img src="https://tordroid.com/b/version-2.2.3-f2b134?style=flat&labelColor=15181e" alt="Version 2.2.3"></a>
+  <a href="https://github.com/1tordroid/Tordroid-Plus-Releases/releases/latest"><img src="https://tordroid.com/b/version-2.3.0-f2b134?style=flat&labelColor=15181e" alt="Version 2.3.0"></a>
   <img src="https://tordroid.com/b/Android-8.0%2B-5fd38d?style=flat&labelColor=15181e" alt="Android 8.0 or newer">
   <a href="https://github.com/1tordroid/Tordroid-Plus-Releases/releases"><img src="https://tordroid.com/badge/plus.svg" alt="Downloads till date"></a>
 </p>
