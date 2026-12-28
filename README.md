@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/1tordroid/Tordroid-Plus-Releases/releases/latest"><img src="https://tordroid.com/b/version-2.3.0-f2b134?style=flat&labelColor=15181e" alt="Version 2.3.0"></a>
+  <a href="https://github.com/1tordroid/Tordroid-Plus-Releases/releases/latest"><img src="https://tordroid.com/b/version-2.4.0-f2b134?style=flat&labelColor=15181e" alt="Version 2.4.0"></a>
   <img src="https://tordroid.com/b/Android-8.0%2B-5fd38d?style=flat&labelColor=15181e" alt="Android 8.0 or newer">
   <a href="https://github.com/1tordroid/Tordroid-Plus-Releases/releases"><img src="https://tordroid.com/badge/plus.svg" alt="Downloads till date"></a>
 </p>
@@ -39,13 +39,14 @@ Phones and tablets, Android 8.0 or newer.
 ## What it does
 
 - Join with a family invite code, or sign in
-- Movies and shows with posters, seasons and episodes
+- Library with posters, genres, ratings, seasons and episodes, and what you have not watched yet
 - Add downloads: paste magnet, ed2k or web links (many at once), pick .torrent files, or tap a magnet link in your browser
 - Filter your files by video, audio and other
 - Torrent search across many sites, and a built-in browser with a link grabber
-- Save files to your phone with pause and resume; see which episodes of a show you have or miss
+- Save files, whole folders or a season to your phone with pause and resume, and watch while they are saved; see which episodes of a show you have or miss
 - Choose audio, subtitles, quality and speed; find subtitles online
-- Your own folder: you see and delete only your own files
+- Your own folder: you see and delete only your own files, with Undo after a delete
+- Share a file or folder with a link and a password, and stop sharing at any time
 - Built-in player that remembers where you stopped, separately for each person, plus Open in VLC
 - WebDAV details for apps like VLC, Kodi and file managers
 - Dark and light themes, phone and tablet layouts

@@ -1,5 +1,24 @@
 # Changelog
 
+## 2.4.0 (28 Dec 2026)
+New
+- Library: everything you have on one page, with recently added titles, films, shows, what you have not watched yet, and cards for genre, rating and year
+- Undo after deleting a file
+- Save a whole folder, a season or a film to your phone with one tap; you see the size and the free space first
+- Share a file or folder with a link, with a password if you like, and stop sharing at any time in Settings, Shared links
+- Storage shows how much your own files take
+- Watch a PikPak file while it is still being saved to your phone
+- Mark films and seasons as watched or not watched
+
+Improvements
+- Film pages show genres, the rating, the file name and how much is left to watch; episodes have pictures
+- You are told before adding a download that does not fit into the storage
+
+Bug fixes
+- Folders with more than 200 files are shown completely
+
+Security fixes and improvements
+
 ## 2.3.0 (28 Dec 2026)
 Improvements
 - The update screen never covers a video: while one plays you see a short note, and the screen comes when you close it
