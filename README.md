@@ -21,6 +21,7 @@ The Android app for Tordroid Plus, a private family drive. Joining needs an invi
 
 |  |  |
 |---|---|
+| ![All you have on one page: by genre, rating and year, or not watched yet](screenshots/library.webp) | ![Share it, then stop it: a link, with a password if you like](screenshots/share.webp) |
 | ![Carry on watching: it remembers where each person stopped](screenshots/home.webp) | ![A folder of your own: you see and delete only your own files](screenshots/files.webp) |
 | ![Follow every download: speed, time left, and what went wrong](screenshots/downloads.webp) | ![Nothing missed: see which episodes of a show you have](screenshots/series.webp) |
 
