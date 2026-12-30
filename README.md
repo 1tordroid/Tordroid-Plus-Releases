@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://tordroid.com/plus/"><img src="screenshots/banner.webp" width="100%" alt="Tordroid Plus: the family drive app. Watch, save and share at home. Invite only. On the right, My Files and Home."></a>
+  <a href="https://tordroid.com/plus/"><img src="screenshots/overview.webp" width="100%" alt="Tordroid Plus at a glance: carry on where you stopped, follow every download, a folder of your own, share with a link and a password"></a>
 </p>
 
 <p align="center">
