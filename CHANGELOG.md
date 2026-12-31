@@ -1,5 +1,27 @@
 # Changelog
 
+## 2.5.0 (31 Dec 2026)
+New
+- Pick your sound and subtitle languages once; videos start in your sound, and the player lists the subtitles in your languages
+- Move subtitles earlier or later until they match the voices
+- Fit or fill the screen
+- Choose which folders show on Home and in the library; the others stay in Files
+
+Improvements
+- Videos load further ahead
+- After a lost connection the video goes on from the same place, and without internet it waits and goes on by itself
+- When PikPak is too slow for the original, the player takes a smaller version and tells you
+- A subtitle found online shows without loading the video again
+- More films are found by their name in other languages
+- When a video can't play, the player says why
+- Old DivX 3 films play in the app, also on phones that have no decoder for them. Other old formats play in the version PikPak has converted
+
+Bug fixes
+- Faulty sound in a file no longer freezes the picture
+- Subtitles that only translate signs are no longer taken for full subtitles
+
+Security fixes and improvements
+
 ## 2.4.0 (28 Dec 2026)
 New
 - Library: everything you have on one page, with recently added titles, films, shows, what you have not watched yet, and cards for genre, rating and year
