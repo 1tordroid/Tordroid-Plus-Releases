@@ -45,7 +45,9 @@ Phones and tablets, Android 8.0 or newer.
 - Filter your files by video, audio and other
 - Torrent search across many sites, and a built-in browser with a link grabber
 - Save files, whole folders or a season to your phone with pause and resume, and watch while they are saved; see which episodes of a show you have or miss
-- Choose audio, subtitles, quality and speed; find subtitles online
+- Choose your sound and subtitle languages once, move subtitles until they match the voices, fit or fill the screen, and find subtitles online
+- Old DivX 3 films play in the app, also on phones that have no decoder for them
+- Choose which folders show on Home and in the library
 - Your own folder: you see and delete only your own files, with Undo after a delete
 - Share a file or folder with a link and a password, and stop sharing at any time
 - Built-in player that remembers where you stopped, separately for each person, plus Open in VLC
